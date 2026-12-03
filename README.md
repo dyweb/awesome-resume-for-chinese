@@ -204,6 +204,8 @@ PS: 大部分 HTML/JS 的中文支持都不是问题，因此截图并不全是�
 	<img src="https://i.postimg.cc/fb9hQf4q/Resume.png" width="350">
 </div>
 
+- [poetsc/ats-resume-templates](https://github.com/poetsc/ats-resume-templates) MIT 开源单栏 ATS 友好简历模板集（含中英双语程序员 Markdown、Word `.docx`、学术 CV 及纯文本自查清单）, by [@poetsc](https://github.com/poetsc)
+
 
 ## Typst
 
