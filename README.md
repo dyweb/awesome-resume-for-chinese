@@ -204,6 +204,13 @@ PS: 大部分 HTML/JS 的中文支持都不是问题，因此截图并不全是�
 	<img src="https://i.postimg.cc/fb9hQf4q/Resume.png" width="350">
 </div>
 
+- [youyinian288/easy-resume-opensource](https://github.com/youyinian288/easy-resume-opensource) 免登录、纯本地运行的开源多语言简历编辑器（含 17 套中/英/日/德/法 ATS 模板、无水印 PDF/DOCX 导出与本地 ATS 解析器），在线体验 [cv.oncebench.com/zh](https://cv.oncebench.com/zh)，by [@youyinian288](https://github.com/youyinian288)
+
+<div align="center">
+	<img src="https://cv.oncebench.com/landing/zh-classic.webp" width="350">
+	<img src="https://cv.oncebench.com/landing/en-jakes-latex.webp" width="350">
+</div>
+
 
 ## Typst
 
